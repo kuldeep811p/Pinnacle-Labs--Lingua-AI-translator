@@ -43,4 +43,4 @@ LinguaAI is a sleek, browser-based translation web app that supports 100+ langua
 
 1. **Clone or download** the repository:
 ```bash
-git clone https://github.com/yourusername/linguaai-translator.git
+git clone https://github.com/kuldeep811p/Pinnacle-Labs--Lingua-AI-translator
